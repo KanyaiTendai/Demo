@@ -1,0 +1,13 @@
+Performance run: AccessToken
+Profile:       3 requests, 1 concurrent users, max 0.5 req/s
+Outcome:       completed
+Duration:      4.31 s
+Requests sent: 3 (3 succeeded, 0 rate limited)
+Error rate:    0.0 %
+Observed rate: 0.50 req/s
+Response time: min 305 ms, avg 321 ms, p50 317 ms, p90 341 ms, p95 341 ms, max 341 ms
+
+  #  start (s)  duration (ms)  status
+  1       0.00            341  200
+  2       2.00            317  200
+  3       4.00            305  200
